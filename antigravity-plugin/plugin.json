@@ -1,0 +1,20 @@
+{
+  "name": "neon-dsh-bridge",
+  "displayName": "Neon DSH Bridge",
+  "version": "1.0.0",
+  "description": "Dual-layer closed-loop orchestration connecting Antigravity (Neon SOTA planner) with DeepSeek Harness (DSH executor) over local HTTP without MCP polling overhead.",
+  "author": {
+    "name": "ysq-991",
+    "url": "https://github.com/ysq-991"
+  },
+  "homepage": "https://github.com/ysq-991/neon-dsh-bridge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ysq-991/neon-dsh-bridge"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用deepseek辅助你，实现这个模块并跑通测试",
+    "用deepseek辅助你，拆解并执行下一步实验任务"
+  ]
+}
