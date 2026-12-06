@@ -1,0 +1,20 @@
+{
+  "task_id": "task-001",
+  "mode": "rework_delta",
+  "outer_loop_count": 1,
+  "workspace": {
+    "id": "ag-ws-01",
+    "name": "my-project",
+    "root_path": "/abs/path/to/my-project",
+    "ensure_create": true
+  },
+  "input_files": ["src/feature.py"],
+  "target_files": ["src/feature.py"],
+  "wish": "Add type annotations and docstring to add_numbers(a, b) in src/feature.py.",
+  "constraints": [
+    "Keep function signature backward compatible."
+  ],
+  "reject_reason": "Missing type annotations and docstring per architecture review.",
+  "verify_cmd": "python -m py_compile src/feature.py",
+  "max_inner_retries": 4
+}

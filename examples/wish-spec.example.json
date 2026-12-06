@@ -1,0 +1,19 @@
+{
+  "task_id": "task-001",
+  "mode": "wish_autonomous",
+  "outer_loop_count": 0,
+  "workspace": {
+    "id": "ag-ws-01",
+    "name": "my-project",
+    "root_path": "/abs/path/to/my-project",
+    "ensure_create": true
+  },
+  "input_files": ["src/reference.py"],
+  "target_files": ["src/feature.py"],
+  "wish": "Implement add_numbers(a, b) in src/feature.py following src/reference.py conventions.",
+  "constraints": [
+    "Do not modify src/reference.py."
+  ],
+  "verify_cmd": "python -m py_compile src/feature.py",
+  "max_inner_retries": 4
+}

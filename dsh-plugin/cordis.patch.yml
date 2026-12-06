@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-neon-bridge
+      name: dsh-neon-bridge
+      config:
+        port: 3847
+        host: 127.0.0.1

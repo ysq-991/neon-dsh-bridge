@@ -1,0 +1,21 @@
+{
+  "name": "dsh-neon-bridge",
+  "version": "1.0.0",
+  "description": "Cordis execution bridge plugin for Antigravity (Neon) <-> DeepSeek Harness (DSH) closed-loop orchestration.",
+  "type": "module",
+  "main": "lib/index.js",
+  "bin": {
+    "dsh-neon-bridge": "bin/server.mjs"
+  },
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

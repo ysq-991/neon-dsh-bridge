@@ -1,0 +1,8 @@
+node_modules/
+logs/
+*.log
+.env
+.env.*
+.dsh_workflow/
+.DS_Store
+Thumbs.db
